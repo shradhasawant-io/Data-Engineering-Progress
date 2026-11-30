@@ -1,0 +1,11 @@
+import json
+
+file = {
+    "id": 101,
+    "name":"Shivam",
+    "age":20,
+    "skills":['A','B','C']
+        }
+
+with open("JSONPractice/Practice.json",'w') as f:
+    json.dump(file,f)
