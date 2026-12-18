@@ -3,6 +3,7 @@ class One:
         self.name = name
         self.age = age
         
+    #Polymorphism    
     def show(self):
         print(f"Your name is {self.name} and age is {self.age}")
         
@@ -11,7 +12,7 @@ class Two:
             super().__init__(name,age)
             self.city = city
             
-            
+    #Polymorphism       
     def show(self):
             print(f"Your name is {self.name} , age is {self.age} and city is {self.city}")
             
@@ -19,7 +20,8 @@ class Three(Two,One):
     def __init__(self,name,age,city,state):
             super().__init__(name,age,city)
             self.state = state
-                
+    
+    #Polymorphism ----> A same name having many different forms           
     def show(self):
         print(f"Your name is {self.name} , age is {self.age} , city is {self.city} and state is {self.state}")
         
